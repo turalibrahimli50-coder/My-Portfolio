@@ -1,7 +1,9 @@
+import Link from 'next/link';
+
 export default function Logo() {
   return (
-    <a href="/" aria-label="Ana səhifə">
-      <svg width="60" height="60" viewBox="99 188 826 640" style={{ display: "block" }} version="1.1" xmlns="http://www.w3.org/2000/svg" fill="#000000">
+    <Link href="/" aria-label="Ana səhifə" className="inline-block leading-none">
+      <svg width="60" height="60" viewBox="99 188 826 640" className="block" version="1.1" xmlns="http://www.w3.org/2000/svg" fill="#000000">
         <g id="SVGRepo_bgCarrier" strokeWidth="0"></g>
         <g id="SVGRepo_tracerCarrier" strokeLinecap="round" strokeLinejoin="round"></g>
         <g id="SVGRepo_iconCarrier">
@@ -14,6 +16,6 @@ export default function Logo() {
           <path d="M459.9 624.6l-114.3-45.3 114.3-43.7v-46.5L296.1 560v39.5l163.8 71.2zM568.7 454.8h-34.4L475.1 702h33.8zM747.9 560.3l-164-70.9v45.8l114.4 44.5-114.4 45v46.2l164-71.4z" fill="#005BFF"></path>
         </g>
       </svg>
-    </a>
+    </Link>
   );
 }
