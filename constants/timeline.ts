@@ -14,7 +14,7 @@ export const TIMELINE_ITEMS: TimelineItem[] = [
   },
   {
     icon: createElement(Icon2),
-    year: "2024 - 2025",
+    year: "2023 - 2024",
     title: "Front-End Development Bootcamp",
     desc: "Intensive front-end development course focused on HTML, CSS, JavaScript, React, and modern UI development practices.",
     location: "Remote / Self-paced Learning",
@@ -23,7 +23,7 @@ export const TIMELINE_ITEMS: TimelineItem[] = [
   },
   {
     icon: createElement(Icon3And4),
-    year: "2025 - 2026",
+    year: "2024 - Present",
     title: "Front-End Development Tutor / Assistant",
     desc: "Worked as a tutor assistant in a 6-month front-end development course, helping beginners learn HTML, CSS, JavaScript, and React.",
     location: "Baku, Azerbaijan / Online",
@@ -32,7 +32,7 @@ export const TIMELINE_ITEMS: TimelineItem[] = [
   },
   {
     icon: createElement(Icon3And4),
-    year: "2026 - Present",
+    year: "2024 - Present",
     title: "Freelance Front-End Developer",
     desc: "Worked on multiple freelance projects including admin dashboards, landing pages, and UI components using React, Next.js, and Tailwind CSS.",
     location: "Remote / Azerbaijan",
